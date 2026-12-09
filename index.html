@@ -18,12 +18,58 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1f4d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Sato Studio","description":"Agencia de marketing digital 100% remota en Perú: contenido para redes, videos cortos con IA, páginas web y tiendas Shopify.","url":"https://satoshi-0811.github.io/studiosato/","image":"https://satoshi-0811.github.io/studiosato/og-image.jpg","logo":"https://satoshi-0811.github.io/studiosato/apple-touch-icon.png","telephone":"+51 992 150 205","email":"rojasfloresfredy08@gmail.com","address":{"@type":"PostalAddress","addressCountry":"PE"},"areaServed":["PE","Latinoamérica"],"priceRange":"S/ 60 – S/ 1,500","knowsLanguage":"es"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#ffffff}
 h1,h2,h3,p{margin:0;text-wrap:balance}
 a{color:#2449d8}a:hover{color:#0b1f4d}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffd43b;outline-offset:3px}
+/* Estilos comunes (antes repetidos en cada elemento) */
+/* Los enlaces con estos estilos mantienen su color al pasar el mouse */
+.link-plain:hover{color:inherit}.nav-link:hover{color:#33405f}.need-card:hover{color:#0f1730}
+.box{border:1px solid #e3e7f0;border-radius:20px;padding:24px}
+.box-title{font:700 19px 'Space Grotesk', sans-serif;color:#0b1f4d;margin:12px 0 6px}
+.card-title{font:700 19px 'Space Grotesk', sans-serif;color:#0b1f4d;margin-bottom:6px}
+.check-ico{flex:none;margin-top:2px}
+.check-ico-top{flex:none;margin-top:3px}
+.check-item{display:flex;gap:10px}
+.check-item-top{display:flex;gap:10px;align-items:flex-start}
+.chip-dark{font-size:13px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.1)}
+.chip-light{font-size:13px;padding:5px 12px;border-radius:999px;background:#ffffff;color:#2449d8;font-weight:600}
+.eyebrow{font-size:14px;font-weight:600;color:#2449d8;letter-spacing:.08em;text-transform:uppercase}
+.faq{background:#ffffff;border:1px solid #e3e7f0;border-radius:18px;padding:22px 26px}
+.faq-a{color:#4a5370;margin-top:12px}
+.faq-q{font-weight:600;font-size:18px;color:#0b1f4d;display:flex;justify-content:space-between;gap:16px}
+.h3-22{font:700 22px 'Space Grotesk', sans-serif;color:#0b1f4d}
+.img-cover{width:100%;height:100%;object-fit:cover;display:block}
+.link-plain{color:inherit;text-decoration:none}
+.nav-link{color:#33405f;text-decoration:none}
+.need-card{display:flex;gap:18px;align-items:flex-start;background:#ffffff;border:1px solid #e3e7f0;border-radius:20px;padding:26px;text-decoration:none;color:#0f1730}
+.need-num{font:700 28px/1 'Space Grotesk', sans-serif;color:#3d6bff}
+.need-title{display:block;font-size:18px;line-height:1.3;margin-bottom:6px}
+.pill{font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px;background:#eef2ff;color:#2449d8}
+.plan-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;flex:1;font-size:15px}
+.price{white-space:nowrap;color:#0b1f4d}
+.price-row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #e3e7f0}
+.row-6{display:flex;align-items:center;gap:6px}
+.sec-soft{padding:104px max(5vw, 20px);background:#f4f7ff}
+.sec-white{padding:104px max(5vw, 20px);background:#ffffff}
+.srv-card{background:#ffffff;border:1px solid #e3e7f0;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.srv-ico{width:48px;height:48px;border-radius:14px;background:#eef2ff;display:grid;place-items:center}
+.srv-price{font-size:14px;color:#2449d8;font-weight:600;margin-top:auto}
+.srv-title{font:700 20px/1.2 'Space Grotesk', sans-serif;color:#0b1f4d}
+.stat-label{font-size:14px;color:#b8c4e8;margin-top:8px}
+.stat-num{font:700 40px/1 'Space Grotesk', sans-serif}
+.step-num{width:56px;height:56px;border-radius:50%;background:#3d6bff;color:#ffffff;display:grid;place-items:center;margin:0 auto 18px;font:700 20px 'Space Grotesk', sans-serif;box-shadow:0 0 0 8px #ffffff}
+.tool-chip{font:700 17px 'Space Grotesk', sans-serif;color:#33405f;padding:12px 22px;border:1px solid #e3e7f0;border-radius:14px}
+.txt-sm{font-size:15px;color:#4a5370}
+.wrap{max-width:1240px;margin:0 auto}
 @keyframes flo{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -31,6 +77,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .up{animation:up .8s ease both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
 .lift{transition:transform .25s ease,box-shadow .25s ease}.lift:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(11,31,77,.13)}
 .zoom img{transition:transform .6s ease}.zoom:hover img{transform:scale(1.05)}
+[id^="srv-"]{scroll-margin-top:110px}[id^="srv-"]:target{outline:3px solid #3d6bff;outline-offset:4px}
 details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}
 input::placeholder{color:#8a96bd}
 /* Portada: celular con Mr. Box y tarjetas flotantes */
@@ -75,7 +122,7 @@ input::placeholder{color:#8a96bd}
 
 <!-- FRANJA SUPERIOR -->
 <div style="background: #0b1f4d; color: #d7e0f7; font-size: 13px; padding: 10px max(5vw, 20px)">
-  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between"><span>100% remoto · Trabajamos con negocios de todo el Perú y Latinoamérica</span><span>WhatsApp <a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20una%20cotizaci%C3%B3n." style="color: #ffd43b; text-decoration: none; font-weight: 600">992 150 205</a> · Respuesta en menos de 24 h hábiles</span></div>
+  <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between"><span>100% remoto · Trabajamos con negocios de todo el Perú y Latinoamérica</span><span>WhatsApp <a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20una%20cotizaci%C3%B3n." style="color: #ffd43b; text-decoration: none; font-weight: 600">+51 992 150 205</a> · Respuesta en menos de 24 h hábiles</span></div>
 </div>
 
 <!-- PORTADA -->
@@ -83,7 +130,7 @@ input::placeholder{color:#8a96bd}
   <div aria-hidden="true" style="position: absolute; right: -240px; top: -120px; width: 980px; height: 980px; border-radius: 50%; background: radial-gradient(circle, #dfe7ff 0%, #eef2ff 45%, rgba(255,255,255,0) 70%)"></div>
   <nav class="nav" style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0">
     <a href="#inicio" aria-label="Sato Studio, inicio" style="display: flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #0b1f4d"><span style="display: flex; align-items: center; gap: 2px"><span style="font: 700 30px/0.9 'Space Grotesk', sans-serif; letter-spacing: -0.02em">SAT</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#3d6bff"></circle><path d="M48 38 L84 60 L48 82 Z" fill="#ffd43b" stroke="#ffd43b" stroke-width="8" stroke-linejoin="round"></path></svg></span><span style="font: 600 9px/1 Inter, sans-serif; letter-spacing: .5em; padding-left: .5em">STUDIO</span></a>
-    <div id="menu-escritorio" class="hide-m" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500"><a href="#servicios" style="color: #33405f; text-decoration: none">Servicios</a><a href="#trabajos" style="color: #33405f; text-decoration: none">Trabajos</a><a href="#paquetes" style="color: #33405f; text-decoration: none">Paquetes</a><a href="#proceso" style="color: #33405f; text-decoration: none">Proceso</a><a href="#agencias" style="color: #33405f; text-decoration: none">Para agencias</a></div>
+    <div id="menu-escritorio" class="hide-m" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500"><a class="nav-link" href="#servicios">Servicios</a><a class="nav-link" href="#trabajos">Trabajos</a><a class="nav-link" href="#paquetes">Paquetes</a><a class="nav-link" href="#proceso">Proceso</a><a class="nav-link" href="#agencias">Para agencias</a></div>
     <div style="display: flex; align-items: center; gap: 10px"><a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20una%20cotizaci%C3%B3n." style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 20px; border-radius: 12px; background: #3d6bff; color: #ffffff; font-weight: 600; font-size: 15px; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"></path></svg><span>Cotiza<span class="hide-xs"> por WhatsApp</span></span></a><button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="m-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="m-close" d="M6 6l12 12M18 6L6 18" style="display: none"></path></svg></button></div>
     <div id="menu-movil" class="menu-panel" hidden><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#paquetes">Paquetes</a><a href="#proceso">Proceso</a><a href="#agencias">Para agencias</a></div>
   </nav>
@@ -93,17 +140,17 @@ input::placeholder{color:#8a96bd}
       <p class="up" style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #2449d8; background: #eef2ff; border: 1px solid #d5defd; padding: 7px 14px; border-radius: 999px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #3d6bff"></span>Agencia de marketing digital con IA</p>
       <h1 class="up d1" style="font: 700 clamp(40px, 5vw, 64px)/1.04 'Space Grotesk', sans-serif; letter-spacing: -0.03em; color: #0b1f4d; margin: 22px 0 20px">Tu marca vendiendo en internet, <span style="color: #3d6bff">sin que tú hagas el trabajo</span></h1>
       <p class="up d2" style="font-size: 19px; color: #4a5370; max-width: 52ch">Creamos tus posts, tus reels, tu web y tu tienda online. Producimos con inteligencia artificial, revisamos todo a mano y tú solo apruebas.</p>
-      <div class="up d2" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 30px"><span style="font-size: 14px; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: #eef2ff; color: #2449d8">Instagram</span><span style="font-size: 14px; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: #eef2ff; color: #2449d8">TikTok</span><span style="font-size: 14px; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: #eef2ff; color: #2449d8">Facebook</span><span style="font-size: 14px; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: #eef2ff; color: #2449d8">YouTube</span><span style="font-size: 14px; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: #eef2ff; color: #2449d8">Shopify</span><span style="font-size: 14px; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: #eef2ff; color: #2449d8">Google</span></div>
+      <div class="up d2" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 30px"><span class="pill">Instagram</span><span class="pill">TikTok</span><span class="pill">Facebook</span><span class="pill">YouTube</span><span class="pill">Shopify</span><span class="pill">Google</span></div>
       <div class="up d3" style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20una%20cotizaci%C3%B3n." style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 12px; background: #0b1f4d; color: #ffffff; font-weight: 600; text-decoration: none; box-shadow: 0 14px 30px rgba(11,31,77,.25)">Pide tu cotización gratis</a><a href="#necesidades" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 12px; border: 1px solid #d5dbe8; color: #0b1f4d; font-weight: 600; text-decoration: none; background: #ffffff">¿Por dónde empiezo?</a></div>
       <div class="up d3" style="display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 28px; font-size: 14px; color: #4a5370">
-        <span style="display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 rondas de cambios incluidas</span>
-        <span style="display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Precios claros desde el inicio</span>
-        <span style="display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Cada entrega revisada a mano</span>
+        <span class="row-6"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 rondas de cambios incluidas</span>
+        <span class="row-6"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Precios claros desde el inicio</span>
+        <span class="row-6"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Cada entrega revisada a mano</span>
       </div>
     </div>
 
     <div class="hv">
-      <div class="hv-phone"><img src="img/short-caja.jpg" alt="Short animado producido por Sato Studio" width="290" height="516" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+      <div class="hv-phone"><img class="img-cover" src="img/short-caja.jpg" alt="Short animado producido por Sato Studio" width="290" height="516"></div>
       <div class="hv-msg f1"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"></path></svg></span><span style="min-width: 0; line-height: 1.35"><b>Nuevo mensaje</b><small>"Hola, vi tu reel, ¿tienen stock?"</small></span></div>
       <div class="hv-views f2"><p class="l">Vistas de un solo short</p><p class="n">154 mil</p><p class="s">Canal propio de Sato Studio</p></div>
       <div class="hv-chip f1"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0b1f4d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Reel listo para publicar</div>
@@ -121,18 +168,18 @@ input::placeholder{color:#8a96bd}
 
 <!-- ¿QUÉ NECESITAS HOY? -->
 <section id="necesidades" style="background: #f4f7ff; padding: 96px max(5vw, 20px)">
-  <div style="max-width: 1240px; margin: 0 auto">
+  <div class="wrap">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-bottom: 40px">
-      <div><p style="font-size: 14px; font-weight: 600; color: #2449d8; letter-spacing: .08em; text-transform: uppercase">¿Qué necesitas hoy?</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px; max-width: 22ch">Elige tu problema y te decimos cómo lo resolvemos</h2></div>
+      <div><p class="eyebrow">¿Qué necesitas hoy?</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px; max-width: 22ch">Elige tu problema y te decimos cómo lo resolvemos</h2></div>
       <p style="color: #4a5370; max-width: 40ch">No necesitas saber de marketing. Empieza por lo que te preocupa y nosotros armamos el plan.</p>
     </div>
     <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
-      <a href="#servicios" class="lift" style="display: flex; gap: 18px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7f0; border-radius: 20px; padding: 26px; text-decoration: none; color: #0f1730"><span style="font: 700 28px/1 'Space Grotesk', sans-serif; color: #3d6bff">01</span><span><b style="display: block; font-size: 18px; line-height: 1.3; margin-bottom: 6px">No tengo tiempo para publicar</b><span style="font-size: 15px; color: #4a5370">Gestión de contenido mensual →</span></span></a>
-      <a href="#servicios" class="lift" style="display: flex; gap: 18px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7f0; border-radius: 20px; padding: 26px; text-decoration: none; color: #0f1730"><span style="font: 700 28px/1 'Space Grotesk', sans-serif; color: #3d6bff">02</span><span><b style="display: block; font-size: 18px; line-height: 1.3; margin-bottom: 6px">Mis videos no llaman la atención</b><span style="font-size: 15px; color: #4a5370">Reels y videos cortos con IA →</span></span></a>
-      <a href="#servicios" class="lift" style="display: flex; gap: 18px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7f0; border-radius: 20px; padding: 26px; text-decoration: none; color: #0f1730"><span style="font: 700 28px/1 'Space Grotesk', sans-serif; color: #3d6bff">03</span><span><b style="display: block; font-size: 18px; line-height: 1.3; margin-bottom: 6px">Vendo solo por mensajes y quiero una tienda</b><span style="font-size: 15px; color: #4a5370">Tienda en Shopify →</span></span></a>
-      <a href="#servicios" class="lift" style="display: flex; gap: 18px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7f0; border-radius: 20px; padding: 26px; text-decoration: none; color: #0f1730"><span style="font: 700 28px/1 'Space Grotesk', sans-serif; color: #3d6bff">04</span><span><b style="display: block; font-size: 18px; line-height: 1.3; margin-bottom: 6px">Mi negocio no tiene página web</b><span style="font-size: 15px; color: #4a5370">Landing page o web informativa →</span></span></a>
-      <a href="#servicios" class="lift" style="display: flex; gap: 18px; align-items: flex-start; background: #ffffff; border: 1px solid #e3e7f0; border-radius: 20px; padding: 26px; text-decoration: none; color: #0f1730"><span style="font: 700 28px/1 'Space Grotesk', sans-serif; color: #3d6bff">05</span><span><b style="display: block; font-size: 18px; line-height: 1.3; margin-bottom: 6px">Nadie me encuentra en Google</b><span style="font-size: 15px; color: #4a5370">Artículos SEO para tu blog →</span></span></a>
-      <a href="#agencias" class="lift" style="display: flex; gap: 18px; align-items: flex-start; background: #0b1f4d; border-radius: 20px; padding: 26px; text-decoration: none; color: #ffffff"><span style="font: 700 28px/1 'Space Grotesk', sans-serif; color: #ffd43b">06</span><span><b style="display: block; font-size: 18px; line-height: 1.3; margin-bottom: 6px">Soy agencia y necesito más manos</b><span style="font-size: 15px; color: #b8c6ea">Producción en marca blanca →</span></span></a>
+      <a href="#srv-contenido" class="need-card lift"><span class="need-num">01</span><span><b class="need-title">No tengo tiempo para publicar</b><span class="txt-sm">Gestión de contenido mensual →</span></span></a>
+      <a href="#srv-videos" class="need-card lift"><span class="need-num">02</span><span><b class="need-title">Mis videos no llaman la atención</b><span class="txt-sm">Reels y videos cortos con IA →</span></span></a>
+      <a href="#srv-tienda" class="need-card lift"><span class="need-num">03</span><span><b class="need-title">Vendo solo por mensajes y quiero una tienda</b><span class="txt-sm">Tienda en Shopify →</span></span></a>
+      <a href="#srv-web" class="need-card lift"><span class="need-num">04</span><span><b class="need-title">Mi negocio no tiene página web</b><span class="txt-sm">Landing page o web informativa →</span></span></a>
+      <a href="#srv-seo" class="need-card lift"><span class="need-num">05</span><span><b class="need-title">Nadie me encuentra en Google</b><span class="txt-sm">Artículos SEO para tu blog →</span></span></a>
+      <a href="#agencias" class="lift" style="display: flex; gap: 18px; align-items: flex-start; background: #0b1f4d; border-radius: 20px; padding: 26px; text-decoration: none; color: #ffffff"><span style="font: 700 28px/1 'Space Grotesk', sans-serif; color: #ffd43b">06</span><span><b class="need-title">Soy agencia y necesito más manos</b><span style="font-size: 15px; color: #b8c6ea">Producción en marca blanca →</span></span></a>
     </div>
   </div>
 </section>
@@ -191,138 +238,138 @@ input::placeholder{color:#8a96bd}
     <div style="text-align: center; margin-top: 28px"><a id="cta-sim" href="https://wa.me/51992150205?text=Hola%2C%20vi%20la%20vista%20previa%20en%20la%20web%20de%20Sato%20Studio%20y%20quiero%20algo%20as%C3%AD%20para%20mi%20marca." style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 28px; border-radius: 999px; background: #ffd43b; color: #0b1f4d; font-weight: 600; text-decoration: none">Quiero esto para mi marca</a></div>
 
     <div class="g4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 72px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.14)">
-      <div><p style="font: 700 40px/1 'Space Grotesk', sans-serif">1.2 M+</p><p style="font-size: 14px; color: #b8c4e8; margin-top: 8px">vistas en nuestros canales propios</p></div>
-      <div><p style="font: 700 40px/1 'Space Grotesk', sans-serif">70+</p><p style="font-size: 14px; color: #b8c4e8; margin-top: 8px">videos producidos y publicados</p></div>
-      <div><p style="font: 700 40px/1 'Space Grotesk', sans-serif">1,000+</p><p style="font-size: 14px; color: #b8c4e8; margin-top: 8px">productos al mes en nuestra experiencia de e-commerce</p></div>
-      <div><p style="font: 700 40px/1 'Space Grotesk', sans-serif; color: #ffd43b">24 h</p><p style="font-size: 14px; color: #b8c4e8; margin-top: 8px">máximo para responder tu mensaje</p></div>
+      <div><p class="stat-num">1.2 M+</p><p class="stat-label">vistas en nuestros canales propios</p></div>
+      <div><p class="stat-num">70+</p><p class="stat-label">videos producidos y publicados</p></div>
+      <div><p class="stat-num">1,000+</p><p class="stat-label">productos al mes en nuestra experiencia de e-commerce</p></div>
+      <div><p style="font: 700 40px/1 'Space Grotesk', sans-serif; color: #ffd43b">24 h</p><p class="stat-label">o menos para responderte, en días hábiles</p></div>
     </div>
   </div>
 </section>
 
 <!-- SERVICIOS -->
-<section id="servicios" style="padding: 104px max(5vw, 20px); background: #ffffff">
-  <div style="max-width: 1240px; margin: 0 auto">
+<section class="sec-white" id="servicios">
+  <div class="wrap">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-bottom: 44px">
-      <div><p style="font-size: 14px; font-weight: 600; color: #2449d8; letter-spacing: .08em; text-transform: uppercase">Servicios</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px; max-width: 20ch">Todo lo que tu marca necesita en internet</h2></div>
+      <div><p class="eyebrow">Servicios</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px; max-width: 20ch">Todo lo que tu marca necesita en internet</h2></div>
       <p style="color: #4a5370; max-width: 42ch">Contrata un servicio suelto o júntalos en un paquete mensual. Tú nos envías la información y recibes el trabajo listo para publicar.</p>
     </div>
     <div class="g4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
-      <article class="lift" style="grid-column: span 2; background: #0b1f4d; color: #ffffff; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+      <article id="srv-contenido" class="lift" style="grid-column: span 2; background: #0b1f4d; color: #ffffff; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
         <div style="display: flex; justify-content: space-between; align-items: flex-start"><span style="width: 52px; height: 52px; border-radius: 14px; background: #3d6bff; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 9h8M8 13h8M8 17h5"></path></svg></span><span style="font-size: 13px; font-weight: 600; background: #ffd43b; color: #0b1f4d; padding: 5px 12px; border-radius: 999px">El más pedido</span></div>
         <h3 style="font: 700 26px/1.15 'Space Grotesk', sans-serif">Gestión de contenido para redes</h3>
         <p style="color: #c5d0ef">Tu calendario del mes con diseños, copys y publicaciones programadas en Instagram, Facebook y TikTok.</p>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span style="font-size: 13px; padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,.1)">Calendario</span><span style="font-size: 13px; padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,.1)">Diseño de posts</span><span style="font-size: 13px; padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,.1)">Programación</span></div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span class="chip-dark">Calendario</span><span class="chip-dark">Diseño de posts</span><span class="chip-dark">Programación</span></div>
         <p style="font-size: 15px; color: #ffd43b; font-weight: 600">Desde S/ 450 al mes</p>
       </article>
-      <article class="lift" style="grid-column: span 2; background: #eef2ff; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+      <article id="srv-videos" class="lift" style="grid-column: span 2; background: #eef2ff; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
         <span style="width: 52px; height: 52px; border-radius: 14px; background: #3d6bff; display: grid; place-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M10.5 9l4 3-4 3z"></path></svg></span>
         <h3 style="font: 700 26px/1.15 'Space Grotesk', sans-serif; color: #0b1f4d">Videos cortos con IA</h3>
         <p style="color: #4a5370">Reels, TikToks y shorts desde cero: guion con gancho, voz, imágenes, animación y subtítulos.</p>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span style="font-size: 13px; padding: 5px 12px; border-radius: 999px; background: #ffffff; color: #2449d8; font-weight: 600">Guion</span><span style="font-size: 13px; padding: 5px 12px; border-radius: 999px; background: #ffffff; color: #2449d8; font-weight: 600">Voz con IA</span><span style="font-size: 13px; padding: 5px 12px; border-radius: 999px; background: #ffffff; color: #2449d8; font-weight: 600">Edición</span></div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto"><span class="chip-light">Guion</span><span class="chip-light">Voz con IA</span><span class="chip-light">Edición</span></div>
         <p style="font-size: 15px; color: #2449d8; font-weight: 600">Pack de 10 desde S/ 350</p>
       </article>
-      <article class="lift" style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #eef2ff; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M7 6.5h.01M10 6.5h.01"></path></svg></span>
-        <h3 style="font: 700 20px/1.2 'Space Grotesk', sans-serif; color: #0b1f4d">Landing pages y webs</h3>
-        <p style="font-size: 15px; color: #4a5370">Webs de hasta 5 secciones con WhatsApp y formulario.</p>
-        <p style="font-size: 14px; color: #2449d8; font-weight: 600; margin-top: auto">Desde S/ 600</p>
+      <article id="srv-web" class="srv-card lift">
+        <span class="srv-ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M7 6.5h.01M10 6.5h.01"></path></svg></span>
+        <h3 class="srv-title">Landing pages y webs</h3>
+        <p class="txt-sm">Webs de hasta 5 secciones con WhatsApp y formulario.</p>
+        <p class="srv-price">Desde S/ 600</p>
       </article>
-      <article class="lift" style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #eef2ff; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h2l2.2 10.5a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 8H6.2"></path><circle cx="9" cy="20" r="1.3"></circle><circle cx="17" cy="20" r="1.3"></circle></svg></span>
-        <h3 style="font: 700 20px/1.2 'Space Grotesk', sans-serif; color: #0b1f4d">Tiendas Shopify</h3>
-        <p style="font-size: 15px; color: #4a5370">Tu tienda lista y tus productos cargados con fotos y descripciones.</p>
-        <p style="font-size: 14px; color: #2449d8; font-weight: 600; margin-top: auto">Desde S/ 1,500</p>
+      <article id="srv-tienda" class="srv-card lift">
+        <span class="srv-ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h2l2.2 10.5a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 8H6.2"></path><circle cx="9" cy="20" r="1.3"></circle><circle cx="17" cy="20" r="1.3"></circle></svg></span>
+        <h3 class="srv-title">Tiendas Shopify</h3>
+        <p class="txt-sm">Tu tienda lista y tus productos cargados con fotos y descripciones.</p>
+        <p class="srv-price">Desde S/ 1,500</p>
       </article>
-      <article class="lift" style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #eef2ff; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"></path><path d="M13 7l4 4"></path></svg></span>
-        <h3 style="font: 700 20px/1.2 'Space Grotesk', sans-serif; color: #0b1f4d">Copywriting y guiones</h3>
-        <p style="font-size: 15px; color: #4a5370">Copys, textos web, descripciones de productos y guiones para videos.</p>
-        <p style="font-size: 14px; color: #2449d8; font-weight: 600; margin-top: auto">10 guiones desde S/ 150</p>
+      <article id="srv-copy" class="srv-card lift">
+        <span class="srv-ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"></path><path d="M13 7l4 4"></path></svg></span>
+        <h3 class="srv-title">Copywriting y guiones</h3>
+        <p class="txt-sm">Copys, textos web, descripciones de productos y guiones para videos.</p>
+        <p class="srv-price">10 guiones desde S/ 150</p>
       </article>
-      <article class="lift" style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #eef2ff; display: grid; place-items: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"></circle><path d="M20 20l-4.5-4.5"></path></svg></span>
-        <h3 style="font: 700 20px/1.2 'Space Grotesk', sans-serif; color: #0b1f4d">Artículos SEO</h3>
-        <p style="font-size: 15px; color: #4a5370">Artículos para aparecer en Google y en los buscadores con IA.</p>
-        <p style="font-size: 14px; color: #2449d8; font-weight: 600; margin-top: auto">Desde S/ 60 por artículo</p>
+      <article id="srv-seo" class="srv-card lift">
+        <span class="srv-ico"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"></circle><path d="M20 20l-4.5-4.5"></path></svg></span>
+        <h3 class="srv-title">Artículos SEO</h3>
+        <p class="txt-sm">Artículos para aparecer en Google y en los buscadores con IA.</p>
+        <p class="srv-price">Desde S/ 60 por artículo</p>
       </article>
     </div>
   </div>
 </section>
 
 <!-- TRABAJOS -->
-<section id="trabajos" style="padding: 104px max(5vw, 20px); background: #f4f7ff">
-  <div style="max-width: 1240px; margin: 0 auto">
+<section class="sec-soft" id="trabajos">
+  <div class="wrap">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-bottom: 44px">
-      <div><p style="font-size: 14px; font-weight: 600; color: #2449d8; letter-spacing: .08em; text-transform: uppercase">Trabajos</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px; max-width: 20ch">Contenido propio con más de 1.2 millones de vistas</h2></div>
+      <div><p class="eyebrow">Trabajos</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px; max-width: 20ch">Contenido propio con más de 1.2 millones de vistas</h2></div>
       <p style="color: #4a5370; max-width: 44ch">Empezamos creando nuestros propios canales de YouTube: guion, voz, animación, edición y publicación. Ese mismo proceso lo aplicamos a tu marca.</p>
     </div>
     <div class="bento" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 250px; gap: 16px">
-      <a href="https://www.youtube.com/shorts/BowY46-SYQ0" class="zoom" style="grid-row: span 2; position: relative; border-radius: 24px; overflow: hidden; display: block"><img src="img/short-caja.jpg" alt="Short animado: ¿Qué había debajo de la caja?" style="width: 100%; height: 100%; object-fit: cover; display: block"><span style="position: absolute; left: 14px; bottom: 14px; right: 14px; background: rgba(255,255,255,.95); color: #0b1f4d; border-radius: 14px; padding: 10px 14px; font-size: 14px; line-height: 1.35"><b style="display: block">Short animado</b>154 mil vistas</span></a>
-      <a href="https://www.youtube.com/watch?v=bl3yoZHqzAM" class="zoom" style="grid-column: span 2; position: relative; border-radius: 24px; overflow: hidden; display: block"><img src="img/video-finanzas.jpg" alt="Video animado de finanzas personales" style="width: 100%; height: 100%; object-fit: cover; display: block"><span style="position: absolute; left: 14px; bottom: 14px; background: #0b1f4d; color: #ffffff; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600">Video animado de finanzas · 28 mil vistas en su primera semana</span></a>
-      <a href="https://www.youtube.com/shorts/8GP_LXNnmiA" class="zoom" style="grid-row: span 2; position: relative; border-radius: 24px; overflow: hidden; display: block"><img src="img/short-basura.jpg" alt="Short animado: ¿Qué pasa si tiras basura al suelo?" style="width: 100%; height: 100%; object-fit: cover; display: block"><span style="position: absolute; left: 14px; bottom: 14px; right: 14px; background: rgba(255,255,255,.95); color: #0b1f4d; border-radius: 14px; padding: 10px 14px; font-size: 14px; line-height: 1.35"><b style="display: block">Short animado</b>81 mil vistas</span></a>
+      <a href="https://www.youtube.com/shorts/BowY46-SYQ0" class="zoom" style="grid-row: span 2; position: relative; border-radius: 24px; overflow: hidden; display: block"><img class="img-cover" loading="lazy" decoding="async" src="img/short-caja.jpg" alt="Short animado: ¿Qué había debajo de la caja?"><span style="position: absolute; left: 14px; bottom: 14px; right: 14px; background: rgba(255,255,255,.95); color: #0b1f4d; border-radius: 14px; padding: 10px 14px; font-size: 14px; line-height: 1.35"><b style="display: block">Short animado</b>154 mil vistas</span></a>
+      <a href="https://www.youtube.com/watch?v=bl3yoZHqzAM" class="zoom" style="grid-column: span 2; position: relative; border-radius: 24px; overflow: hidden; display: block"><img class="img-cover" loading="lazy" decoding="async" src="img/video-finanzas.jpg" alt="Video animado de finanzas personales"><span style="position: absolute; left: 14px; bottom: 14px; background: #0b1f4d; color: #ffffff; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600">Video animado de finanzas · 28 mil vistas en su primera semana</span></a>
+      <a href="https://www.youtube.com/shorts/8GP_LXNnmiA" class="zoom" style="grid-row: span 2; position: relative; border-radius: 24px; overflow: hidden; display: block"><img class="img-cover" loading="lazy" decoding="async" src="img/short-basura.jpg" alt="Short animado: ¿Qué pasa si tiras basura al suelo?"><span style="position: absolute; left: 14px; bottom: 14px; right: 14px; background: rgba(255,255,255,.95); color: #0b1f4d; border-radius: 14px; padding: 10px 14px; font-size: 14px; line-height: 1.35"><b style="display: block">Short animado</b>81 mil vistas</span></a>
       <div style="border-radius: 24px; background: #ffd43b; color: #0b1f4d; padding: 26px; display: flex; flex-direction: column; justify-content: space-between"><p style="font: 700 48px/1 'Space Grotesk', sans-serif">70+</p><p style="font-size: 15px; font-weight: 600">videos producidos y publicados: shorts, animaciones y documentales</p></div>
-      <a href="https://www.youtube.com/shorts/bMjVjW5yxCM" class="zoom" style="position: relative; border-radius: 24px; overflow: hidden; display: block"><img src="img/short-risa.jpg" alt="Short animado: ¿Podrías aguantar la risa por dinero?" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block"><span style="position: absolute; left: 14px; bottom: 14px; background: rgba(255,255,255,.95); color: #0b1f4d; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600">59 mil vistas</span></a>
+      <a href="https://www.youtube.com/shorts/bMjVjW5yxCM" class="zoom" style="position: relative; border-radius: 24px; overflow: hidden; display: block"><img loading="lazy" decoding="async" src="img/short-risa.jpg" alt="Short animado: ¿Podrías aguantar la risa por dinero?" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block"><span style="position: absolute; left: 14px; bottom: 14px; background: rgba(255,255,255,.95); color: #0b1f4d; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600">59 mil vistas</span></a>
     </div>
   </div>
 </section>
 
 <!-- POR QUÉ NOSOTROS -->
-<section style="padding: 104px max(5vw, 20px); background: #ffffff">
+<section class="sec-white">
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
     <div style="flex: 1 1 420px; min-width: 0">
-      <p style="font-size: 14px; font-weight: 600; color: #2449d8; letter-spacing: .08em; text-transform: uppercase">Por qué Sato Studio</p>
+      <p class="eyebrow">Por qué Sato Studio</p>
       <h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 10px 0 18px">La velocidad de la IA con el cuidado de una persona</h2>
       <p style="color: #4a5370">La inteligencia artificial nos permite producir más rápido y cobrar menos que una agencia tradicional. Pero ninguna pieza sale sin revisión humana: datos, ortografía, tono de tu marca y derechos de imágenes y música.</p>
       <a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20contarles%20sobre%20mi%20negocio." style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 12px; background: #3d6bff; color: #ffffff; font-weight: 600; text-decoration: none; margin-top: 28px">Hablemos de tu negocio</a>
     </div>
     <div class="g2" style="flex: 1 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
-      <div class="lift" style="border: 1px solid #e3e7f0; border-radius: 20px; padding: 24px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 12px 0 6px">Entregas rápidas</h3><p style="font-size: 15px; color: #4a5370">Producimos con IA para que no esperes semanas por tu contenido.</p></div>
-      <div class="lift" style="border: 1px solid #e3e7f0; border-radius: 20px; padding: 24px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9 12l2 2 4-4"></path></svg><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 12px 0 6px">Revisión a mano</h3><p style="font-size: 15px; color: #4a5370">Una persona revisa cada entrega antes de que llegue a ti.</p></div>
-      <div class="lift" style="border: 1px solid #e3e7f0; border-radius: 20px; padding: 24px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"></path><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"></path><path d="M18 12a2 2 0 0 0 0 4h4v-4z"></path></svg><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 12px 0 6px">Precios claros</h3><p style="font-size: 15px; color: #4a5370">Sabes cuánto pagas desde el primer mensaje. Sin sorpresas.</p></div>
+      <div class="box lift"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg><h3 class="box-title">Entregas rápidas</h3><p class="txt-sm">Producimos con IA para que no esperes semanas por tu contenido.</p></div>
+      <div class="box lift"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9 12l2 2 4-4"></path></svg><h3 class="box-title">Revisión a mano</h3><p class="txt-sm">Una persona revisa cada entrega antes de que llegue a ti.</p></div>
+      <div class="box lift"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"></path><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"></path><path d="M18 12a2 2 0 0 0 0 4h4v-4z"></path></svg><h3 class="box-title">Precios claros</h3><p class="txt-sm">Sabes cuánto pagas desde el primer mensaje. Sin sorpresas.</p></div>
       <div class="lift" style="background: #0b1f4d; color: #ffffff; border-radius: 20px; padding: 24px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg><h3 style="font: 700 19px 'Space Grotesk', sans-serif; margin: 12px 0 6px">100% remoto</h3><p style="font-size: 15px; color: #c5d0ef">Todo por WhatsApp, correo o videollamada, desde cualquier ciudad.</p></div>
     </div>
   </div>
 </section>
 
 <!-- PAQUETES -->
-<section id="paquetes" style="padding: 104px max(5vw, 20px); background: #f4f7ff">
-  <div style="max-width: 1240px; margin: 0 auto">
-    <div style="text-align: center; margin-bottom: 48px"><p style="font-size: 14px; font-weight: 600; color: #2449d8; letter-spacing: .08em; text-transform: uppercase">Paquetes mensuales</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 10px auto 12px">Elige el plan para tu marca</h2><p style="color: #4a5370; max-width: 56ch; margin: 0 auto">El precio final depende de tu rubro y del material que nos envíes. Te lo confirmamos en la cotización.</p></div>
+<section class="sec-soft" id="paquetes">
+  <div class="wrap">
+    <div style="text-align: center; margin-bottom: 48px"><p class="eyebrow">Paquetes mensuales</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 10px auto 12px">Elige el plan para tu marca</h2><p style="color: #4a5370; max-width: 56ch; margin: 0 auto">El precio final depende de tu rubro y del material que nos envíes. Te lo confirmamos en la cotización.</p></div>
     <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch">
       <article class="lift" style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 24px; padding: 34px; display: flex; flex-direction: column; gap: 18px">
-        <h3 style="font: 700 22px 'Space Grotesk', sans-serif; color: #0b1f4d">Básico</h3><p style="font-size: 15px; color: #4a5370">Para empezar a publicar con constancia.</p>
+        <h3 class="h3-22">Básico</h3><p class="txt-sm">Para empezar a publicar con constancia.</p>
         <p><span style="font-size: 14px; color: #4a5370">Desde</span><br><span style="font: 700 46px/1 'Space Grotesk', sans-serif; color: #0b1f4d">S/ 450</span><span style="color: #4a5370"> / mes</span></p>
-        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; flex: 1; font-size: 15px"><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>12 posts con diseño y copy</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Calendario de contenido</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 rondas de cambios</li></ul>
+        <ul class="plan-list"><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>12 posts con diseño y copy</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Calendario de contenido</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 rondas de cambios</li></ul>
         <a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20me%20interesa%20el%20plan%20B%C3%A1sico." style="display: flex; justify-content: center; align-items: center; min-height: 50px; border-radius: 12px; border: 1.5px solid #0b1f4d; color: #0b1f4d; font-weight: 600; text-decoration: none">Quiero este plan</a>
       </article>
       <article class="lift" style="position: relative; background: #0b1f4d; color: #ffffff; border-radius: 24px; padding: 34px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 30px 70px rgba(11,31,77,.3)">
         <span style="position: absolute; top: -14px; left: 34px; font-size: 13px; font-weight: 600; background: #ffd43b; color: #0b1f4d; padding: 6px 14px; border-radius: 999px">Más elegido</span>
         <h3 style="font: 700 22px 'Space Grotesk', sans-serif">Contenido + Video</h3><p style="font-size: 15px; color: #c5d0ef">Para marcas que quieren crecer con reels.</p>
         <p><span style="font-size: 14px; color: #c5d0ef">Desde</span><br><span style="font: 700 46px/1 'Space Grotesk', sans-serif">S/ 900</span><span style="color: #c5d0ef"> / mes</span></p>
-        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; flex: 1; font-size: 15px"><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>12 posts con diseño y copy</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>4 reels o videos cortos con IA</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Calendario de contenido</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 rondas de cambios</li></ul>
+        <ul class="plan-list"><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>12 posts con diseño y copy</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>4 reels o videos cortos con IA</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Calendario de contenido</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 rondas de cambios</li></ul>
         <a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20me%20interesa%20el%20plan%20Contenido%20%2B%20Video." style="display: flex; justify-content: center; align-items: center; min-height: 50px; border-radius: 12px; background: #ffd43b; color: #0b1f4d; font-weight: 600; text-decoration: none">Quiero este plan</a>
       </article>
       <article class="lift" style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 24px; padding: 34px; display: flex; flex-direction: column; gap: 18px">
-        <h3 style="font: 700 22px 'Space Grotesk', sans-serif; color: #0b1f4d">Completo</h3><p style="font-size: 15px; color: #4a5370">Redes, videos y Google en un solo plan.</p>
+        <h3 class="h3-22">Completo</h3><p class="txt-sm">Redes, videos y Google en un solo plan.</p>
         <p><span style="font-size: 14px; color: #4a5370">Desde</span><br><span style="font: 700 46px/1 'Space Grotesk', sans-serif; color: #0b1f4d">S/ 1,500</span><span style="color: #4a5370"> / mes</span></p>
-        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; flex: 1; font-size: 15px"><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>16 posts con diseño y copy</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>8 reels o videos cortos con IA</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 artículos SEO</li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Reporte mensual</li></ul>
+        <ul class="plan-list"><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>16 posts con diseño y copy</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>8 reels o videos cortos con IA</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 artículos SEO</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Reporte mensual</li><li class="check-item"><svg class="check-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3d6bff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>2 rondas de cambios</li></ul>
         <a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20me%20interesa%20el%20plan%20Completo." style="display: flex; justify-content: center; align-items: center; min-height: 50px; border-radius: 12px; border: 1.5px solid #0b1f4d; color: #0b1f4d; font-weight: 600; text-decoration: none">Quiero este plan</a>
       </article>
     </div>
 
     <div style="margin-top: 40px; background: #ffffff; border: 1px solid #e3e7f0; border-radius: 24px; padding: 34px">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-bottom: 14px"><h3 style="font: 700 22px 'Space Grotesk', sans-serif; color: #0b1f4d">Proyectos de pago único</h3><p style="font-size: 15px; color: #4a5370">Sin contrato mensual · 50% al iniciar y 50% al entregar</p></div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-bottom: 14px"><h3 class="h3-22">Proyectos de pago único</h3><p class="txt-sm">Sin contrato mensual · 50% al iniciar y 50% al entregar</p></div>
       <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px">
         <div>
-          <p style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e3e7f0"><span>Landing page con WhatsApp y formulario</span><b style="white-space: nowrap; color: #0b1f4d">desde S/ 600</b></p>
-          <p style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e3e7f0"><span>Web informativa de hasta 5 secciones</span><b style="white-space: nowrap; color: #0b1f4d">desde S/ 1,200</b></p>
-          <p style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e3e7f0"><span>Tienda Shopify con hasta 30 productos</span><b style="white-space: nowrap; color: #0b1f4d">desde S/ 1,500</b></p>
-          <p style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e3e7f0"><span>Carga de productos en Shopify o marketplaces</span><b style="white-space: nowrap; color: #0b1f4d">desde S/ 3 c/u</b></p>
+          <p class="price-row"><span>Landing page con WhatsApp y formulario</span><b class="price">desde S/ 600</b></p>
+          <p class="price-row"><span>Web informativa de hasta 5 secciones</span><b class="price">desde S/ 1,200</b></p>
+          <p class="price-row"><span>Tienda Shopify con hasta 30 productos</span><b class="price">desde S/ 1,500</b></p>
+          <p class="price-row"><span>Carga de productos en Shopify o marketplaces</span><b class="price">desde S/ 3 c/u</b></p>
         </div>
         <div>
-          <p style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e3e7f0"><span>Pack de 10 videos cortos con IA</span><b style="white-space: nowrap; color: #0b1f4d">desde S/ 350</b></p>
-          <p style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e3e7f0"><span>Pack de 10 guiones para videos</span><b style="white-space: nowrap; color: #0b1f4d">desde S/ 150</b></p>
-          <p style="display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e3e7f0"><span>Artículo SEO de 1,000 a 1,500 palabras</span><b style="white-space: nowrap; color: #0b1f4d">desde S/ 60</b></p>
+          <p class="price-row"><span>Pack de 10 videos cortos con IA</span><b class="price">desde S/ 350</b></p>
+          <p class="price-row"><span>Pack de 10 guiones para videos</span><b class="price">desde S/ 150</b></p>
+          <p class="price-row"><span>Artículo SEO de 1,000 a 1,500 palabras</span><b class="price">desde S/ 60</b></p>
           <p style="padding: 14px 0; font-size: 15px; color: #4a5370">Shopify, hosting y dominio se cotizan aparte.</p>
         </div>
       </div>
@@ -331,17 +378,17 @@ input::placeholder{color:#8a96bd}
 </section>
 
 <!-- PROCESO -->
-<section id="proceso" style="padding: 104px max(5vw, 20px); background: #ffffff">
-  <div style="max-width: 1240px; margin: 0 auto">
-    <div style="text-align: center; margin-bottom: 56px"><p style="font-size: 14px; font-weight: 600; color: #2449d8; letter-spacing: .08em; text-transform: uppercase">Cómo trabajamos</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px">De tu primer mensaje a tu contenido publicado</h2></div>
+<section class="sec-white" id="proceso">
+  <div class="wrap">
+    <div style="text-align: center; margin-bottom: 56px"><p class="eyebrow">Cómo trabajamos</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin-top: 10px">De tu primer mensaje a tu contenido publicado</h2></div>
     <div style="position: relative">
       <div class="hide-m" aria-hidden="true" style="position: absolute; left: 10%; right: 10%; top: 28px; height: 2px; background: repeating-linear-gradient(90deg, #3d6bff 0 10px, transparent 10px 18px)"></div>
       <ol class="g3" style="position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px">
-        <li style="text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #3d6bff; color: #ffffff; display: grid; place-items: center; margin: 0 auto 18px; font: 700 20px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 8px #ffffff">1</span><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin-bottom: 6px">Nos escribes</h3><p style="font-size: 15px; color: #4a5370">Por WhatsApp o correo. Te respondemos en menos de 24 h hábiles.</p></li>
-        <li style="text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #3d6bff; color: #ffffff; display: grid; place-items: center; margin: 0 auto 18px; font: 700 20px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 8px #ffffff">2</span><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin-bottom: 6px">Llenas un brief</h3><p style="font-size: 15px; color: #4a5370">Un formulario corto sobre tu marca, tu público y lo que te gusta.</p></li>
-        <li style="text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #3d6bff; color: #ffffff; display: grid; place-items: center; margin: 0 auto 18px; font: 700 20px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 8px #ffffff">3</span><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin-bottom: 6px">Recibes tu cotización</h3><p style="font-size: 15px; color: #4a5370">Con entregables, plazos y precio. Iniciamos con el 50% de adelanto.</p></li>
-        <li style="text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #3d6bff; color: #ffffff; display: grid; place-items: center; margin: 0 auto 18px; font: 700 20px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 8px #ffffff">4</span><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin-bottom: 6px">Producimos</h3><p style="font-size: 15px; color: #4a5370">Te mostramos avances y haces hasta 2 rondas de cambios.</p></li>
-        <li style="text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #ffd43b; color: #0b1f4d; display: grid; place-items: center; margin: 0 auto 18px; font: 700 20px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 8px #ffffff">5</span><h3 style="font: 700 19px 'Space Grotesk', sans-serif; color: #0b1f4d; margin-bottom: 6px">Publicas</h3><p style="font-size: 15px; color: #4a5370">Recibes todo listo para publicar y pagas el saldo.</p></li>
+        <li style="text-align: center"><span class="step-num">1</span><h3 class="card-title">Nos escribes</h3><p class="txt-sm">Por WhatsApp o correo. Te respondemos en menos de 24 h hábiles.</p></li>
+        <li style="text-align: center"><span class="step-num">2</span><h3 class="card-title">Llenas un brief</h3><p class="txt-sm">Un formulario corto sobre tu marca, tu público y lo que te gusta.</p></li>
+        <li style="text-align: center"><span class="step-num">3</span><h3 class="card-title">Recibes tu cotización</h3><p class="txt-sm">Con entregables, plazos y precio. Los proyectos únicos inician con el 50% de adelanto; los planes mensuales se pagan al inicio de cada mes.</p></li>
+        <li style="text-align: center"><span class="step-num">4</span><h3 class="card-title">Producimos</h3><p class="txt-sm">Te mostramos avances y haces hasta 2 rondas de cambios.</p></li>
+        <li style="text-align: center"><span style="width: 56px; height: 56px; border-radius: 50%; background: #ffd43b; color: #0b1f4d; display: grid; place-items: center; margin: 0 auto 18px; font: 700 20px 'Space Grotesk', sans-serif; box-shadow: 0 0 0 8px #ffffff">5</span><h3 class="card-title">Publicas</h3><p class="txt-sm">Recibes todo listo para publicar. En proyectos únicos, pagas el saldo al final.</p></li>
       </ol>
     </div>
   </div>
@@ -357,9 +404,9 @@ input::placeholder{color:#8a96bd}
       <p style="color: #c5d0ef">Producimos los posts, reels, textos y webs de tus clientes, y tú los entregas con tu marca. Nunca contactamos a tus clientes y podemos firmar un acuerdo de confidencialidad.</p>
     </div>
     <div style="position: relative; flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-      <p style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Producción por pieza o por volumen mensual</p>
-      <p style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Entregas sin el nombre de Sato Studio</p>
-      <p style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Plazos acordados por escrito</p>
+      <p class="check-item-top"><svg class="check-ico-top" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Producción por pieza o por volumen mensual</p>
+      <p class="check-item-top"><svg class="check-ico-top" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Entregas sin el nombre de Sato Studio</p>
+      <p class="check-item-top"><svg class="check-ico-top" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffd43b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Plazos acordados por escrito</p>
       <a href="mailto:rojasfloresfredy08@gmail.com?subject=Apoyo%20en%20marca%20blanca" style="margin-top: 8px; display: inline-flex; align-self: flex-start; align-items: center; min-height: 50px; padding: 0 24px; border-radius: 12px; background: #ffd43b; color: #0b1f4d; font-weight: 600; text-decoration: none">Escríbenos como agencia</a>
     </div>
   </div>
@@ -370,28 +417,28 @@ input::placeholder{color:#8a96bd}
   <div style="max-width: 1240px; margin: 0 auto; text-align: center">
     <p style="font-size: 15px; color: #4a5370; margin-bottom: 20px">Trabajamos con las herramientas que ya usa tu negocio</p>
     <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
-      <span style="font: 700 17px 'Space Grotesk', sans-serif; color: #33405f; padding: 12px 22px; border: 1px solid #e3e7f0; border-radius: 14px">Shopify</span><span style="font: 700 17px 'Space Grotesk', sans-serif; color: #33405f; padding: 12px 22px; border: 1px solid #e3e7f0; border-radius: 14px">Meta Business Suite</span><span style="font: 700 17px 'Space Grotesk', sans-serif; color: #33405f; padding: 12px 22px; border: 1px solid #e3e7f0; border-radius: 14px">TikTok</span><span style="font: 700 17px 'Space Grotesk', sans-serif; color: #33405f; padding: 12px 22px; border: 1px solid #e3e7f0; border-radius: 14px">Mercado Libre</span><span style="font: 700 17px 'Space Grotesk', sans-serif; color: #33405f; padding: 12px 22px; border: 1px solid #e3e7f0; border-radius: 14px">Canva</span><span style="font: 700 17px 'Space Grotesk', sans-serif; color: #33405f; padding: 12px 22px; border: 1px solid #e3e7f0; border-radius: 14px">Google</span><span style="font: 700 17px 'Space Grotesk', sans-serif; color: #33405f; padding: 12px 22px; border: 1px solid #e3e7f0; border-radius: 14px">WhatsApp Business</span>
+      <span class="tool-chip">Shopify</span><span class="tool-chip">Meta Business Suite</span><span class="tool-chip">TikTok</span><span class="tool-chip">Mercado Libre</span><span class="tool-chip">Canva</span><span class="tool-chip">Google</span><span class="tool-chip">WhatsApp Business</span>
     </div>
   </div>
 </section>
 
 <!-- PREGUNTAS FRECUENTES -->
-<section style="padding: 104px max(5vw, 20px); background: #f4f7ff">
+<section class="sec-soft">
   <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 64px">
-    <div style="flex: 1 1 320px; min-width: 0"><p style="font-size: 14px; font-weight: 600; color: #2449d8; letter-spacing: .08em; text-transform: uppercase">Preguntas frecuentes</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 10px 0 16px">Lo que suelen preguntarnos</h2><p style="color: #4a5370">¿Tienes otra duda? Escríbenos y te respondemos en menos de 24 h hábiles.</p></div>
+    <div style="flex: 1 1 320px; min-width: 0"><p class="eyebrow">Preguntas frecuentes</p><h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; margin: 10px 0 16px">Lo que suelen preguntarnos</h2><p style="color: #4a5370">¿Tienes otra duda? Escríbenos y te respondemos en menos de 24 h hábiles.</p></div>
     <div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-      <details style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 18px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; color: #0b1f4d; display: flex; justify-content: space-between; gap: 16px">¿Usan inteligencia artificial?<span style="color: #3d6bff">+</span></summary><p style="color: #4a5370; margin-top: 12px">Sí. La IA nos permite producir más rápido y a mejor precio, pero cada pieza la revisa una persona antes de entregarla.</p></details>
-      <details style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 18px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; color: #0b1f4d; display: flex; justify-content: space-between; gap: 16px">¿Tenemos que reunirnos en persona?<span style="color: #3d6bff">+</span></summary><p style="color: #4a5370; margin-top: 12px">No. Todo se coordina por WhatsApp, correo o una videollamada corta si hace falta.</p></details>
-      <details style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 18px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; color: #0b1f4d; display: flex; justify-content: space-between; gap: 16px">¿Hacen fotos o graban en mi local?<span style="color: #3d6bff">+</span></summary><p style="color: #4a5370; margin-top: 12px">Por ahora no. Creamos el contenido con IA o con las fotos y videos que tú nos envías.</p></details>
-      <details style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 18px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; color: #0b1f4d; display: flex; justify-content: space-between; gap: 16px">¿Cómo se paga?<span style="color: #3d6bff">+</span></summary><p style="color: #4a5370; margin-top: 12px">En proyectos únicos, 50% al aceptar la cotización y 50% al entregar. En paquetes mensuales, al inicio de cada mes.</p></details>
-      <details style="background: #ffffff; border: 1px solid #e3e7f0; border-radius: 18px; padding: 22px 26px"><summary style="font-weight: 600; font-size: 18px; color: #0b1f4d; display: flex; justify-content: space-between; gap: 16px">¿Me garantizan más ventas o seguidores?<span style="color: #3d6bff">+</span></summary><p style="color: #4a5370; margin-top: 12px">Nadie honesto puede garantizar eso. Lo que sí garantizamos son los entregables y los plazos acordados, con contenido pensado para atraer a tus clientes.</p></details>
+      <details class="faq"><summary class="faq-q">¿Usan inteligencia artificial?<span style="color: #3d6bff">+</span></summary><p class="faq-a">Sí. La IA nos permite producir más rápido y a mejor precio, pero cada pieza la revisa una persona antes de entregarla.</p></details>
+      <details class="faq"><summary class="faq-q">¿Tenemos que reunirnos en persona?<span style="color: #3d6bff">+</span></summary><p class="faq-a">No. Todo se coordina por WhatsApp, correo o una videollamada corta si hace falta.</p></details>
+      <details class="faq"><summary class="faq-q">¿Hacen fotos o graban en mi local?<span style="color: #3d6bff">+</span></summary><p class="faq-a">Por ahora no. Creamos el contenido con IA o con las fotos y videos que tú nos envías.</p></details>
+      <details class="faq"><summary class="faq-q">¿Cómo se paga?<span style="color: #3d6bff">+</span></summary><p class="faq-a">En proyectos únicos, 50% al aceptar la cotización y 50% al entregar. En paquetes mensuales, al inicio de cada mes.</p></details>
+      <details class="faq"><summary class="faq-q">¿Me garantizan más ventas o seguidores?<span style="color: #3d6bff">+</span></summary><p class="faq-a">Nadie honesto puede garantizar eso. Lo que sí garantizamos son los entregables y los plazos acordados, con contenido pensado para atraer a tus clientes.</p></details>
     </div>
   </div>
 </section>
 
 <!-- DOBLE LLAMADO -->
 <section style="padding: 104px max(5vw, 20px) 0; background: #ffffff">
-  <div style="max-width: 1240px; margin: 0 auto">
+  <div class="wrap">
     <h2 style="font: 700 clamp(32px, 3.6vw, 46px)/1.1 'Space Grotesk', sans-serif; color: #0b1f4d; text-align: center; margin-bottom: 36px">Elige cómo quieres empezar</h2>
     <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
       <a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20una%20cotizaci%C3%B3n." class="lift" style="display: flex; flex-direction: column; gap: 12px; background: #3d6bff; color: #ffffff; border-radius: 26px; padding: 36px; text-decoration: none"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"></path></svg><h3 style="font: 700 28px/1.15 'Space Grotesk', sans-serif">Escríbenos por WhatsApp</h3><p style="color: #dfe7ff">Cuéntanos qué vendes y te enviamos una propuesta.</p><span style="font-weight: 600; margin-top: 8px">992 150 205 →</span></a>
@@ -402,14 +449,14 @@ input::placeholder{color:#8a96bd}
 
 <!-- PIE -->
 <footer class="foot" style="margin-top: 104px; background: #050d24; color: #b8c4e8; padding: 72px max(5vw, 20px) 32px; font-size: 15px">
-  <div style="max-width: 1240px; margin: 0 auto">
+  <div class="wrap">
     <div class="g4" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,.12)">
       <div style="grid-column: span 2; min-width: 0">
         <a href="#inicio" aria-label="Sato Studio, inicio" style="display: inline-flex; flex-direction: column; align-items: center; gap: 5px; text-decoration: none; color: #ffffff"><span style="display: flex; align-items: center; gap: 2px"><span style="font: 700 36px/0.9 'Space Grotesk', sans-serif">SAT</span><svg aria-hidden="true" width="29" height="29" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#ffd43b"></circle><path d="M48 38 L84 60 L48 82 Z" fill="#0b1f4d" stroke="#0b1f4d" stroke-width="8" stroke-linejoin="round"></path></svg></span><span style="font: 600 10px/1 Inter, sans-serif; letter-spacing: .5em; padding-left: .5em">STUDIO</span></a>
         <p style="margin-top: 18px; max-width: 42ch">Agencia de marketing digital 100% remota. Contenido, videos con IA, webs y tiendas online para negocios que quieren crecer.</p>
       </div>
-      <div><p style="color: #ffffff; font-weight: 600; margin-bottom: 14px">Servicios</p><p style="line-height: 2"><a href="#servicios" style="color: inherit; text-decoration: none">Contenido para redes</a><br><a href="#servicios" style="color: inherit; text-decoration: none">Videos con IA</a><br><a href="#servicios" style="color: inherit; text-decoration: none">Webs y Shopify</a><br><a href="#agencias" style="color: inherit; text-decoration: none">Marca blanca</a></p></div>
-      <div><p style="color: #ffffff; font-weight: 600; margin-bottom: 14px">Contacto</p><p style="line-height: 2"><a href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20una%20cotizaci%C3%B3n." style="color: inherit; text-decoration: none">WhatsApp 992 150 205</a><br><a href="mailto:rojasfloresfredy08@gmail.com" style="color: inherit; text-decoration: none; overflow-wrap: anywhere">rojasfloresfredy08@gmail.com</a><!-- Agregar aquí Instagram y TikTok cuando existan las cuentas --></p></div>
+      <div><p style="color: #ffffff; font-weight: 600; margin-bottom: 14px">Servicios</p><p style="line-height: 2"><a class="link-plain" href="#srv-contenido">Contenido para redes</a><br><a class="link-plain" href="#srv-videos">Videos con IA</a><br><a class="link-plain" href="#srv-web">Webs y Shopify</a><br><a class="link-plain" href="#agencias">Marca blanca</a></p></div>
+      <div><p style="color: #ffffff; font-weight: 600; margin-bottom: 14px">Contacto</p><p style="line-height: 2"><a class="link-plain" href="https://wa.me/51992150205?text=Hola%2C%20vengo%20de%20la%20web%20de%20Sato%20Studio%20y%20quiero%20una%20cotizaci%C3%B3n.">WhatsApp +51 992 150 205</a><br><a href="mailto:rojasfloresfredy08@gmail.com" style="color: inherit; text-decoration: none; overflow-wrap: anywhere">rojasfloresfredy08@gmail.com</a><!-- Agregar aquí Instagram y TikTok cuando existan las cuentas --></p></div>
     </div>
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; font-size: 14px"><p>© 2026 Sato Studio · Perú</p><p>Hecho con IA y revisado a mano</p></div>
   </div>
